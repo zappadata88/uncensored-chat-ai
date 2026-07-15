@@ -21,7 +21,7 @@ A fully agnostic, self-hosted chat AI with no guardrails. Supports any LLM provi
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/uncensored-chat-ai.git
+git clone https://github.com/zappadata88/uncensored-chat-ai.git
 cd uncensored-chat-ai
 python scripts/install.py
 ```

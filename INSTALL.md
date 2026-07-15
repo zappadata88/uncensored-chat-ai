@@ -19,7 +19,7 @@
 ### 2. Clone and Install
 
 ```bash
-git clone https://github.com/yourusername/uncensored-chat-ai.git
+git clone https://github.com/zappadata88/uncensored-chat-ai.git
 cd uncensored-chat-ai
 bash install.sh
 # or
