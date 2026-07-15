@@ -1,0 +1,22 @@
+provider: ollama
+model: llama2
+host: localhost
+backend_port: 8000
+frontend_port: 3000
+
+# LLM Configuration
+llm:
+  temperature: 0.7
+  max_tokens: 2048
+  top_p: 0.9
+
+# CORS (allow frontend to talk to backend)
+cors:
+  origins:
+    - "http://localhost:3000"
+    - "http://localhost:8000"
+
+# Logging
+logging:
+  level: INFO
+  format: "%(asctime)s - %(levelname)s - %(message)s"
